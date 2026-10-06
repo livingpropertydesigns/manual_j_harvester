@@ -46,4 +46,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.9.0] - 2026-04-20
+
+### Added
+- Initial working harvester with ZIP, FIPS, IECC, and ASHRAE integration
+- Streamlit prototype UI
+- Basic psychrometric grains calculation
+
+### Changed
+- Major refactoring of data pipeline
+- Improved error handling and fallback logic
+
+---
+
 *This project is under active development. Future versions will include full Manual S template, Vectorworks integration, and NOAA 1991–2020 normals support.*
